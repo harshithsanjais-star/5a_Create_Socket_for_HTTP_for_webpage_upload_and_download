@@ -1,6 +1,4 @@
-# 5_Create_Socket_for_HTTP_for_webpage_upload_and_download
-## NAME : KABELAN G K
-## REGISTER NUMBER : 212224110027
+# 5a_Create_Socket_for_HTTP_for_webpage_upload_and_download
 ## AIM :
 To write a PYTHON program for socket for HTTP for web page upload and download
 ## Algorithm
@@ -18,7 +16,7 @@ To write a PYTHON program for socket for HTTP for web page upload and download
 6.Stop the program
 <BR>
 ## Program 
-```py 
+```
 import socket
 
 def send_request(host, port, request):
@@ -46,7 +44,7 @@ def download_file(host, port, filename):
         file.write(file_content.encode())
 
 if __name__ == "__main__":
-    host = '93.184.216.34'
+    host = 'example.com'
     port = 80
 
     # Upload file
@@ -57,9 +55,9 @@ if __name__ == "__main__":
     download_file(host, port, 'example.txt')
     print("File downloaded successfully.")
 ```
-
 ## OUTPUT
-![image](https://github.com/user-attachments/assets/9615f751-a790-4861-a1b0-ee96be4932e7)
+
+![image](https://github.com/user-attachments/assets/fca7a46f-f7d3-49a7-ae17-b7eaa01d6d46)
 
 ## Result
 Thus the socket for HTTP for web page upload and download created and Executed
